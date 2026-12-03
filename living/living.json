@@ -1,6 +1,6 @@
 {
-  "source_ref": "f26d7e6128cee018335f4e7e8dbb96b42a7a7b83",
-  "source_commit": "f26d7e6",
+  "source_ref": "25656bcf8acd523f60805c26b3f104f84fbb986c",
+  "source_commit": "25656bc",
   "memos": [
     {
       "number": "001",
@@ -114,13 +114,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-11-06",
+      "version": "2026-12-03",
       "summary": "Marjum 2026-07 image-domain modeling: the sky/ground/offset/Sun model and its degeneracies, the night fit on tcal v0003 (ground temperature not yet measurable, sky amplitude ~2), when the Sun clears the terrain, solar radio bursts in box-air matched to e-CALLISTO, the raw data at every terrain sunrise and sunset, a calibrated 07-17 excess larger than the concurrent Sun, sky and ground recovery from the rotating antenna, and what the DEM's southern edge does to the horizon (DEM v0004)",
       "pdf": "/living/memo-008.pdf",
-      "pdf_bytes": 2341188,
-      "pdf_sha256": "e8f99d546cdf98cbc79a7b44ace5cea02b124aca9c8e00fe3431838409aef7e9",
-      "commit": "cc88864",
-      "commit_date": "2026-11-06T16:08:12-08:00"
+      "pdf_bytes": 2312476,
+      "pdf_sha256": "3220924030dd23043658730a93353378440d41fa35c1d64b4133304737be693e",
+      "commit": "25656bc",
+      "commit_date": "2026-12-03T15:46:24+00:00"
     },
     {
       "number": "009",
@@ -136,6 +136,21 @@
       "pdf_sha256": "b5f6167e95c4cee27a44d0e361f991f7089eccb9fd4d07c04ef14fc0b5fb2be2",
       "commit": "6bdc5c8",
       "commit_date": "2026-11-06T07:58:39-08:00"
+    },
+    {
+      "number": "010",
+      "slug": "memo-010-marjum-2026-07-solar-bursts-delay",
+      "title": "Preliminary Interferometric Delay Measurements",
+      "authors": [
+        "EIGSEP Team"
+      ],
+      "version": "2026-11-25",
+      "summary": "Marjum 2026-07 independent solar-burst search and preliminary interferometric delay measurements: the 07-15 18:33 burst's frequency drift in both antennas, the frozen blind two-antenna search and its comparison with memo 008's catalog and e-CALLISTO, the 98 high-tier components outside the catalog (unresolved origin), and a preliminary instrumental-delay candidate from the 07-17 bursts with its uncertainty separated into statistical, window, position, alias and convention terms",
+      "pdf": "/living/memo-010.pdf",
+      "pdf_bytes": 760742,
+      "pdf_sha256": "9e7c6024d0b2fbfb6719d76c46910c60bd23f9817abc43ccccbeb3ecd1ec27ac",
+      "commit": "99c8b84",
+      "commit_date": "2026-11-30T08:07:58+00:00"
     }
   ]
 }
