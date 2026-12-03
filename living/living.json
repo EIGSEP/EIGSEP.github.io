@@ -1,6 +1,6 @@
 {
-  "source_ref": "25656bcf8acd523f60805c26b3f104f84fbb986c",
-  "source_commit": "25656bc",
+  "source_ref": "a45faac5b38d31c893c4842aa4217c2d87ca1d7f",
+  "source_commit": "a45faac",
   "memos": [
     {
       "number": "001",
@@ -151,6 +151,21 @@
       "pdf_sha256": "9e7c6024d0b2fbfb6719d76c46910c60bd23f9817abc43ccccbeb3ecd1ec27ac",
       "commit": "99c8b84",
       "commit_date": "2026-11-30T08:07:58+00:00"
+    },
+    {
+      "number": "011",
+      "slug": "memo-011-marjum-2026-07-ground-reflections",
+      "title": "Marjum Pass 2026-07: ground reflections",
+      "authors": [
+        "EIGSEP Team"
+      ],
+      "version": "2026-12-03",
+      "summary": "Marjum 2026-07 ground reflections: the terrain echo in the in-situ S11 against a physical-optics DEM model and the ground's normal-incidence reflectivity, the same echo in the autocorrelation spectra, and memo 008's reflected-sky fits set against it",
+      "pdf": "/living/memo-011.pdf",
+      "pdf_bytes": 1754277,
+      "pdf_sha256": "d299bac34b3fa56e02d472a328dd35f0ab19f12722421ced8fc23ee220f6d804",
+      "commit": "a45faac",
+      "commit_date": "2026-12-03T16:46:26+00:00"
     }
   ]
 }
