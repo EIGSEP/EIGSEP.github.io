@@ -1,6 +1,6 @@
 {
-  "source_ref": "a45faac5b38d31c893c4842aa4217c2d87ca1d7f",
-  "source_commit": "a45faac",
+  "source_ref": "81bc2a5bf42cd768f0632935630eadfc1355dbad",
+  "source_commit": "81bc2a5",
   "memos": [
     {
       "number": "001",
@@ -162,10 +162,10 @@
       "version": "2026-12-03",
       "summary": "Marjum 2026-07 ground reflections: the terrain echo in the in-situ S11 against a physical-optics DEM model and the ground's normal-incidence reflectivity, the same echo in the autocorrelation spectra, and memo 008's reflected-sky fits set against it",
       "pdf": "/living/memo-011.pdf",
-      "pdf_bytes": 1754277,
-      "pdf_sha256": "d299bac34b3fa56e02d472a328dd35f0ab19f12722421ced8fc23ee220f6d804",
-      "commit": "a45faac",
-      "commit_date": "2026-12-03T16:46:26+00:00"
+      "pdf_bytes": 1799450,
+      "pdf_sha256": "4f7e77fc07731d964a4cf5e3cf96f52114ca898ddbc81877a388e5e92f93c9e0",
+      "commit": "81bc2a5",
+      "commit_date": "2026-12-03T18:03:41+00:00"
     }
   ]
 }
