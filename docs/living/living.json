@@ -1,6 +1,6 @@
 {
-  "source_ref": "53b7c020a015a212206f0f14d803af87632c3528",
-  "source_commit": "53b7c02",
+  "source_ref": "e9490ea4231b34e432b7dc9040549782beed1006",
+  "source_commit": "e9490ea",
   "memos": [
     {
       "number": "001",
@@ -24,13 +24,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-10-28",
+      "version": "2026-12-04",
       "summary": "Marjum 2026-07 images, camera poses and positions: antenna and transmitter positions and bounds, the joint MCMC, azimuth zero and the LIDAR check",
       "pdf": "/living/memo-002.pdf",
-      "pdf_bytes": 8053803,
-      "pdf_sha256": "3ecd113bfe5bf7242a95b4520315ff5619c49c1edbd4b2de7c51ecfa9f184dc6",
-      "commit": "85d780a",
-      "commit_date": "2026-11-04T21:03:01-08:00"
+      "pdf_bytes": 9434583,
+      "pdf_sha256": "d301558ea1c243a44d24b36bfacc082dc856b06ef99341cedc1b3d99f591ba80",
+      "commit": "e9490ea",
+      "commit_date": "2026-12-04T21:21:08+00:00"
     },
     {
       "number": "003",
