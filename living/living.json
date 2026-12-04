@@ -1,6 +1,6 @@
 {
-  "source_ref": "e9490ea4231b34e432b7dc9040549782beed1006",
-  "source_commit": "e9490ea",
+  "source_ref": "b0aa131d18fd5ba6f76816d43784d08dc1995eac",
+  "source_commit": "b0aa131",
   "memos": [
     {
       "number": "001",
@@ -9,13 +9,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-10-23",
+      "version": "2026-12-04",
       "summary": "The Marjum 2026-07 dataset: observation parameters, configuration history, timeline and events, combs and the transmitter, geometry and conventions",
       "pdf": "/living/memo-001.pdf",
-      "pdf_bytes": 1782121,
-      "pdf_sha256": "052f96f7f9bd7b0d42b080bf12cfbd926d30d6235449d27847a7c8650830334c",
-      "commit": "44da813",
-      "commit_date": "2026-10-24T00:40:21+00:00"
+      "pdf_bytes": 1813968,
+      "pdf_sha256": "91668c8f30375d6676895a62d040184a8c2784c4d689b2eb4c6b684c08d18acb",
+      "commit": "b0aa131",
+      "commit_date": "2026-12-04T15:27:12-08:00"
     },
     {
       "number": "002",
@@ -25,12 +25,12 @@
         "EIGSEP Team"
       ],
       "version": "2026-12-04",
-      "summary": "Marjum 2026-07 images, camera poses and positions: antenna and transmitter positions and bounds, the joint MCMC, azimuth zero and the LIDAR check",
+      "summary": "Marjum 2026-07 images, camera poses and positions: antenna and transmitter positions and bounds, the joint MCMC, azimuth zero and the LIDAR check; the box-air x box-gnd cross-correlation: the instrumental delay between the signal chains, radio height checks (with memo 010's solar bursts) and box-air's motion",
       "pdf": "/living/memo-002.pdf",
-      "pdf_bytes": 9434583,
-      "pdf_sha256": "d301558ea1c243a44d24b36bfacc082dc856b06ef99341cedc1b3d99f591ba80",
-      "commit": "e9490ea",
-      "commit_date": "2026-12-04T21:21:08+00:00"
+      "pdf_bytes": 9938566,
+      "pdf_sha256": "734d6ad84a192b521941e0ebc229a9ec4db4d882c47673a418a449a1b668e39c",
+      "commit": "0c719a0",
+      "commit_date": "2026-12-04T15:27:06-08:00"
     },
     {
       "number": "003",
