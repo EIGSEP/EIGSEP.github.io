@@ -1,6 +1,6 @@
 {
-  "source_ref": "e1dd534d8ec0e2a57ad1080318a77863b91144fc",
-  "source_commit": "e1dd534",
+  "source_ref": "bed3f27890140d3b92a02a84948b59031ecc1838",
+  "source_commit": "bed3f27",
   "memos": [
     {
       "number": "001",
@@ -117,10 +117,10 @@
       "version": "2026-12-03",
       "summary": "Marjum 2026-07 image-domain modeling: the sky/ground/offset/Sun model and its degeneracies, the night fit on tcal v0003 (ground temperature not yet measurable, sky amplitude ~2), when the Sun clears the terrain, solar radio bursts in box-air matched to e-CALLISTO, the raw data at every terrain sunrise and sunset, a calibrated 07-17 excess larger than the concurrent Sun, sky and ground recovery from the rotating antenna, and what the DEM's southern edge does to the horizon (DEM v0004)",
       "pdf": "/living/memo-008.pdf",
-      "pdf_bytes": 2319179,
-      "pdf_sha256": "7c3d8c84584661d165899091a29ef9d7294490ef666ef1a7502bc94c3a68af1a",
-      "commit": "e1dd534",
-      "commit_date": "2026-12-03T23:45:07+00:00"
+      "pdf_bytes": 2319930,
+      "pdf_sha256": "4c8496ca26b5c70cf702e451a9ce34279aef992adf1b1f6b8846fe37c3c3d161",
+      "commit": "bed3f27",
+      "commit_date": "2026-12-04T00:00:10+00:00"
     },
     {
       "number": "009",
