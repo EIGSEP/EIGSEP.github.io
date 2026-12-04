@@ -1,6 +1,6 @@
 {
-  "source_ref": "bed3f27890140d3b92a02a84948b59031ecc1838",
-  "source_commit": "bed3f27",
+  "source_ref": "53b7c020a015a212206f0f14d803af87632c3528",
+  "source_commit": "53b7c02",
   "memos": [
     {
       "number": "001",
@@ -84,13 +84,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-10-06",
+      "version": "2026-12-03",
       "summary": "Marjum 2026-07 RFI, the two combs and flagging: where the transmitter and box-air self-EMI combs are, their masks, the corrected comb names, the flag products and the v3-beta point-threshold fix",
       "pdf": "/living/memo-006.pdf",
-      "pdf_bytes": 530064,
-      "pdf_sha256": "d62355bd41ede5b8c840367e664650bcd02c852dd54b70433dd04a018c5ec6b3",
-      "commit": "9fa2d2d",
-      "commit_date": "2026-10-06T15:05:41+00:00"
+      "pdf_bytes": 919860,
+      "pdf_sha256": "f73d75ab447b2ccb6c4a2e964c18f15f71f032a0884d77fee81a3a293f32e1a9",
+      "commit": "53b7c02",
+      "commit_date": "2026-12-04T12:07:20-08:00"
     },
     {
       "number": "007",
@@ -166,6 +166,21 @@
       "pdf_sha256": "4f7e77fc07731d964a4cf5e3cf96f52114ca898ddbc81877a388e5e92f93c9e0",
       "commit": "81bc2a5",
       "commit_date": "2026-12-03T18:03:41+00:00"
+    },
+    {
+      "number": "012",
+      "slug": "memo-012-marjum-2026-07-transmitter",
+      "title": "Marjum Pass 2026-07: the transmitter chain in the lab, the weak arm, and what reaches the antenna",
+      "authors": [
+        "EIGSEP Team"
+      ],
+      "version": "2026-12-04",
+      "summary": "Marjum 2026-07 transmitter chain in the lab (2026-10-23 to 11-20): conducted output of each arm per comb tooth, the weak arm localised to the TX box RX6 chain by swapping DACs, fibers, filters and SNAP inputs, the match of the field TX antenna RX6 dipole through its balun, the balun measured as a two-port, and where the TX box power goes",
+      "pdf": "/living/memo-012.pdf",
+      "pdf_bytes": 465386,
+      "pdf_sha256": "3b88c10be9bb50eb25506738283f1829b553d0dfc50552827626cc13e1829635",
+      "commit": "33c8508",
+      "commit_date": "2026-12-04T19:50:24+00:00"
     }
   ]
 }
