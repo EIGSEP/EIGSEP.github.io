@@ -1,6 +1,6 @@
 {
-  "source_ref": "b893d9b2d3b3dfcf57a71147521b2c0e2c397be1",
-  "source_commit": "b893d9b",
+  "source_ref": "32067232762e6e15a8c8554fff5429b13d13afd8",
+  "source_commit": "3206723",
   "memos": [
     {
       "number": "001",
@@ -196,6 +196,21 @@
       "pdf_sha256": "23ee07cc6ffcf583f4fd78ca1bf62db1b4140151889632f6d26a1b2eb44f83ff",
       "commit": "b893d9b",
       "commit_date": "2026-12-05T00:11:32+00:00"
+    },
+    {
+      "number": "014",
+      "slug": "memo-014-marjum-2025-geometry",
+      "title": "Marjum Pass 2025-07: photographs, camera poses and the box position",
+      "authors": [
+        "EIGSEP Team"
+      ],
+      "version": "2026-12-05",
+      "summary": "Marjum 2025-07 geometry: the July 2025 photographs posed against the DEM and the 2026 landmarks, a star plate solve of the night photograph as a check on the skyline poses, and the 2025 box position at two epochs compared with the 2026 antenna",
+      "pdf": "/living/memo-014.pdf",
+      "pdf_bytes": 3092460,
+      "pdf_sha256": "67a6fc423344be9de57dd3a5d5b3eee71d983bf058bb098227cf2759daee20be",
+      "commit": "3206723",
+      "commit_date": "2026-12-05T02:01:28+00:00"
     }
   ]
 }
