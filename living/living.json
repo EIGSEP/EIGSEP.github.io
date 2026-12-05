@@ -1,6 +1,6 @@
 {
-  "source_ref": "c95b7e34168aabe88acc671913ee104267564118",
-  "source_commit": "c95b7e3",
+  "source_ref": "bc2266074ccc069fe0424858e2865afae10dcf5f",
+  "source_commit": "bc22660",
   "memos": [
     {
       "number": "001",
@@ -190,12 +190,12 @@
         "EIGSEP Team"
       ],
       "version": "2026-12-05",
-      "summary": "Marjum 2026-07 sky monopole from the rotating antenna: temporal templates of a sky monopole, the terrain, the Galaxy, the Sun and the transmitter through the empirical beam on the 07-17 raster; why rotation measures only the sky-minus-ground contrast; what survives the other terms; the contrast and solar spectra; on the 07-17 parked night, an offset-free gain from GSM's drift after a time-scale filter, and the slowly moving spectral shapes that are not GSM; the monopole plus the receiver temperature on GSM's scale from both routes, and what an uncalibrated noise wave leaves in it",
+      "summary": "Marjum 2026-07 sky monopole from the rotating antenna: temporal templates of a sky monopole, the terrain, the Galaxy, the Sun and the transmitter through the empirical beam on the 07-17 raster; why rotation measures only the sky-minus-ground contrast; what survives the other terms; the contrast and solar spectra; on the 07-17 parked night, an offset-free gain from GSM's drift after a time-scale filter, and the slowly moving spectral shapes that are not GSM; the monopole plus the receiver temperature on GSM's scale from both routes, and what an uncalibrated noise wave leaves in it; the raster's errors from its own residual, and an azimuth-dependent signal at 171-182 MHz",
       "pdf": "/living/memo-013.pdf",
-      "pdf_bytes": 1438156,
-      "pdf_sha256": "d5f7377ee5976964d329c064d42b9174fd7b1be27ddf23beacd4a89059d9ed6e",
-      "commit": "dcbad3d",
-      "commit_date": "2026-12-05T08:15:36+00:00"
+      "pdf_bytes": 1460825,
+      "pdf_sha256": "2036519cb17bc045ddacf26ab2782c36ba63befe9881ff97386afc9853dacea8",
+      "commit": "bc22660",
+      "commit_date": "2026-12-05T16:03:52+00:00"
     },
     {
       "number": "014",
