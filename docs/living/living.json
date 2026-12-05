@@ -1,6 +1,6 @@
 {
-  "source_ref": "6910511650083f2d91cbf30da24aeb5fab7847fa",
-  "source_commit": "6910511",
+  "source_ref": "c138203318750825df84b06189810e4cee5c7c48",
+  "source_commit": "c138203",
   "memos": [
     {
       "number": "001",
@@ -190,12 +190,12 @@
         "EIGSEP Team"
       ],
       "version": "2026-12-05",
-      "summary": "Marjum 2026-07 sky monopole from the rotating antenna: temporal templates of a sky monopole, the terrain, the Galaxy, the Sun and the transmitter through the empirical beam on the 07-17 raster; why rotation measures only the sky-minus-ground contrast; what survives the other terms; the contrast and solar spectra; on the 07-17 parked night, an offset-free gain from GSM's drift after a time-scale filter, and the slowly moving spectral shapes that are not GSM",
+      "summary": "Marjum 2026-07 sky monopole from the rotating antenna: temporal templates of a sky monopole, the terrain, the Galaxy, the Sun and the transmitter through the empirical beam on the 07-17 raster; why rotation measures only the sky-minus-ground contrast; what survives the other terms; the contrast and solar spectra; on the 07-17 parked night, an offset-free gain from GSM's drift after a time-scale filter, and the slowly moving spectral shapes that are not GSM; the monopole plus the receiver temperature on GSM's scale from both routes, and what an uncalibrated noise wave leaves in it",
       "pdf": "/living/memo-013.pdf",
-      "pdf_bytes": 1407803,
-      "pdf_sha256": "5a79f13e7855327dd6d09d90102f449b073e9778a8e50ec80ab87d9029be6083",
-      "commit": "6910511",
-      "commit_date": "2026-12-05T07:21:18+00:00"
+      "pdf_bytes": 1438156,
+      "pdf_sha256": "d5f7377ee5976964d329c064d42b9174fd7b1be27ddf23beacd4a89059d9ed6e",
+      "commit": "dcbad3d",
+      "commit_date": "2026-12-05T08:15:36+00:00"
     },
     {
       "number": "014",
