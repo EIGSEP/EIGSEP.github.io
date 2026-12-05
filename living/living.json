@@ -1,6 +1,6 @@
 {
-  "source_ref": "c138203318750825df84b06189810e4cee5c7c48",
-  "source_commit": "c138203",
+  "source_ref": "c95b7e34168aabe88acc671913ee104267564118",
+  "source_commit": "c95b7e3",
   "memos": [
     {
       "number": "001",
@@ -24,13 +24,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-12-04",
+      "version": "2026-12-05",
       "summary": "Marjum 2026-07 images, camera poses and positions: antenna and transmitter positions and bounds, the joint MCMC, azimuth zero and the LIDAR check; the box-air x box-gnd cross-correlation: the instrumental delay between the signal chains, radio height checks (with memo 010's solar bursts) and box-air's motion",
       "pdf": "/living/memo-002.pdf",
-      "pdf_bytes": 9938566,
-      "pdf_sha256": "734d6ad84a192b521941e0ebc229a9ec4db4d882c47673a418a449a1b668e39c",
-      "commit": "0c719a0",
-      "commit_date": "2026-12-04T15:27:06-08:00"
+      "pdf_bytes": 11953720,
+      "pdf_sha256": "011118c71726e6b2567ae2598acd093a6551fdeb3bdbd8c9a0ed2f11095cb8b4",
+      "commit": "83549cd",
+      "commit_date": "2026-12-05T12:21:52+00:00"
     },
     {
       "number": "003",

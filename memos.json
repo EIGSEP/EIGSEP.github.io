@@ -3,7 +3,7 @@
     "slug": "memo-Switches_VNA_software",
     "number": 4,
     "title": "Switches and VNA Software for Automation",
-    "date": "2026-12-05T15:27:16.717816+00:00",
+    "date": "2026-12-05T15:39:45.351763+00:00",
     "first_commit_date": "2025-10-18T00:17:00.283363+00:00",
     "authors": [
       "Charlie G. Tolley"
@@ -22,7 +22,7 @@
     "slug": "memo-switch_config_memo",
     "number": 5,
     "title": "Switch Configuration",
-    "date": "2026-12-05T15:27:16.720697+00:00",
+    "date": "2026-12-05T15:39:45.354877+00:00",
     "first_commit_date": "2025-10-18T00:17:00.286408+00:00",
     "authors": [
       "Charlie G. Tolley"
@@ -40,7 +40,7 @@
     "slug": "memo-system_setup",
     "number": 8,
     "title": "Basic System Setup for Measurement",
-    "date": "2026-12-05T15:27:16.723456+00:00",
+    "date": "2026-12-05T15:39:45.358650+00:00",
     "first_commit_date": "2025-10-23T18:27:16.839454+00:00",
     "authors": [
       "Charlie G. Tolley"
@@ -72,8 +72,8 @@
     "slug": "memo-snap_linearity",
     "number": 17,
     "title": "SNAP Linearity",
-    "date": "2026-12-05T15:27:16.728117+00:00",
-    "first_commit_date": "2026-12-05T15:27:16.223031+00:00",
+    "date": "2026-12-05T15:39:45.364096+00:00",
+    "first_commit_date": "2026-12-05T15:39:44.775973+00:00",
     "authors": [
       "Christian H. Bye"
     ],
