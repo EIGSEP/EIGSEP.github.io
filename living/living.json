@@ -1,6 +1,6 @@
 {
-  "source_ref": "e7bfaf4a452c7c24e15759e262164da7ec9df6ee",
-  "source_commit": "e7bfaf4",
+  "source_ref": "b893d9b2d3b3dfcf57a71147521b2c0e2c397be1",
+  "source_commit": "b893d9b",
   "memos": [
     {
       "number": "001",
@@ -181,6 +181,21 @@
       "pdf_sha256": "3b88c10be9bb50eb25506738283f1829b553d0dfc50552827626cc13e1829635",
       "commit": "33c8508",
       "commit_date": "2026-12-04T19:50:24+00:00"
+    },
+    {
+      "number": "013",
+      "slug": "memo-013-marjum-2026-07-sky-monopole",
+      "title": "Marjum Pass 2026-07: the sky monopole from the rotating antenna",
+      "authors": [
+        "EIGSEP Team"
+      ],
+      "version": "2026-12-04",
+      "summary": "Marjum 2026-07 sky monopole from the rotating antenna: temporal templates of a sky monopole, the terrain, the Galaxy, the Sun and the transmitter through the empirical beam on the 07-17 raster; why rotation measures only the sky-minus-ground contrast; what survives the other terms; the contrast and solar spectra",
+      "pdf": "/living/memo-013.pdf",
+      "pdf_bytes": 1112993,
+      "pdf_sha256": "23ee07cc6ffcf583f4fd78ca1bf62db1b4140151889632f6d26a1b2eb44f83ff",
+      "commit": "b893d9b",
+      "commit_date": "2026-12-05T00:11:32+00:00"
     }
   ]
 }
