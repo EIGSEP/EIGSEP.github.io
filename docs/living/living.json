@@ -1,6 +1,6 @@
 {
-  "source_ref": "8f4978045c01e8c9a22698948999b38e233c1b67",
-  "source_commit": "8f49780",
+  "source_ref": "3b651ffd3031a363fed4363f927f47188c774304",
+  "source_commit": "3b651ff",
   "memos": [
     {
       "number": "001",
@@ -204,13 +204,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "summary": "Marjum 2025-07 geometry: the July 2025 photographs posed against the DEM and the 2026 landmarks, a star plate solve of the night photograph as a check on the skyline poses, and the 2025 box position at two epochs compared with the 2026 antenna",
       "pdf": "/living/memo-014.pdf",
-      "pdf_bytes": 3608510,
-      "pdf_sha256": "7270ba47670a02c1887b178aa0dda671bb2e83556e74b4a48ab62f581353ec59",
-      "commit": "4c29e61",
-      "commit_date": "2026-12-05T23:01:17+00:00"
+      "pdf_bytes": 3817871,
+      "pdf_sha256": "1362dcfd4beba3069f6dae20c862f12dbcc1ff49e896f7a8b595bed79a1ade0d",
+      "commit": "3b651ff",
+      "commit_date": "2026-12-07T21:51:14+00:00"
     }
   ]
 }
