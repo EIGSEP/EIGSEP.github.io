@@ -1,6 +1,6 @@
 {
-  "source_ref": "6e885a3bdbd5c4a3a5ee58081d10d4e9837cda34",
-  "source_commit": "6e885a3",
+  "source_ref": "4b696bafa841329624cc9a66fd4f24a7b277d7f5",
+  "source_commit": "4b696ba",
   "memos": [
     {
       "number": "001",
@@ -192,10 +192,10 @@
       "version": "2026-12-07",
       "summary": "Marjum 2026-07 sky monopole from the rotating antenna: temporal templates of a sky monopole, the terrain, the Galaxy, the Sun and the transmitter through the empirical beam on the 07-17 raster; why rotation measures only the sky-minus-ground contrast; what survives the other terms; the contrast and solar spectra; on the 07-17 parked night, an offset-free gain from GSM's drift after a time-scale filter, and the slowly moving spectral shapes that are not GSM; the monopole plus the receiver temperature on GSM's scale from both routes, and what an uncalibrated noise wave leaves in it; the raster's errors from its own residual, and an azimuth-dependent signal at 171-182 MHz",
       "pdf": "/living/memo-013.pdf",
-      "pdf_bytes": 1629226,
-      "pdf_sha256": "fb267190cc689faa1698120692147f8589f03e667ce9f56ae1e50b7e02ae6c1a",
-      "commit": "6e885a3",
-      "commit_date": "2026-12-07T23:22:34+00:00"
+      "pdf_bytes": 1658262,
+      "pdf_sha256": "b3c6ebc98bddf416ffee48387468e1e63e4abf436830bfcf5b30ba07ec3d9c10",
+      "commit": "4b696ba",
+      "commit_date": "2026-12-07T23:47:56+00:00"
     },
     {
       "number": "014",
