@@ -1,6 +1,6 @@
 {
-  "source_ref": "250d24c2967a303eb1ece4645bf83c779cdf0e93",
-  "source_commit": "250d24c",
+  "source_ref": "3b651ffd3031a363fed4363f927f47188c774304",
+  "source_commit": "3b651ff",
   "memos": [
     {
       "number": "001",
@@ -27,10 +27,10 @@
       "version": "2026-12-06",
       "summary": "Marjum 2026-07 images, camera poses and positions: antenna and transmitter positions and bounds, the joint MCMC, azimuth zero and the LIDAR check; the box-air x box-gnd cross-correlation: the instrumental delay between the signal chains, radio height checks (with memo 010's solar bursts) and box-air's motion",
       "pdf": "/living/memo-002.pdf",
-      "pdf_bytes": 14982803,
-      "pdf_sha256": "8a7c198439e8b76c5528a9e4b604e506c498ed8e59da4a049c1686c094ff4a00",
-      "commit": "78499d0",
-      "commit_date": "2026-12-06T20:39:11+00:00"
+      "pdf_bytes": 15246017,
+      "pdf_sha256": "e42d67b0e094e948fcbc54523f49d237696ca271884255391e5c3fc554b55fa4",
+      "commit": "32e386a",
+      "commit_date": "2026-12-06T21:28:10+00:00"
     },
     {
       "number": "003",
@@ -204,13 +204,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "summary": "Marjum 2025-07 geometry: the July 2025 photographs posed against the DEM and the 2026 landmarks, a star plate solve of the night photograph as a check on the skyline poses, and the 2025 box position at two epochs compared with the 2026 antenna",
       "pdf": "/living/memo-014.pdf",
-      "pdf_bytes": 3608510,
-      "pdf_sha256": "7270ba47670a02c1887b178aa0dda671bb2e83556e74b4a48ab62f581353ec59",
-      "commit": "4c29e61",
-      "commit_date": "2026-12-05T23:01:17+00:00"
+      "pdf_bytes": 3817871,
+      "pdf_sha256": "1362dcfd4beba3069f6dae20c862f12dbcc1ff49e896f7a8b595bed79a1ade0d",
+      "commit": "3b651ff",
+      "commit_date": "2026-12-07T21:51:14+00:00"
     }
   ]
 }
