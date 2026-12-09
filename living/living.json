@@ -1,6 +1,6 @@
 {
-  "source_ref": "23c1444f7767db520c7e6948f010d9b914fdca6d",
-  "source_commit": "23c1444",
+  "source_ref": "1ae970f48e1f4a1d006fd0990d4b982860240157",
+  "source_commit": "1ae970f",
   "memos": [
     {
       "number": "001",
@@ -39,13 +39,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-11-06",
+      "version": "2026-12-09",
       "summary": "Marjum 2026-07 pointing: the roll mount and angle conventions, how the pointing table combines its sensors, the 07-17 raster, the potentiometer slip, the table's azimuth zero, elevation zero and failure, LIDAR-code fixes, table defects",
       "pdf": "/living/memo-003.pdf",
-      "pdf_bytes": 1386187,
-      "pdf_sha256": "53d425a6469575794fff449107a788c885233deb2721845ce0bdff2fcf25ca34",
-      "commit": "ee51245",
-      "commit_date": "2026-11-06T16:08:04-08:00"
+      "pdf_bytes": 1535569,
+      "pdf_sha256": "364e40f572a6be767ab1b45595a82219ca43a37439e031ba3fba40fd4d23259c",
+      "commit": "1ae970f",
+      "commit_date": "2026-12-09T11:57:53-08:00"
     },
     {
       "number": "004",
