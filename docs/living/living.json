@@ -1,6 +1,6 @@
 {
-  "source_ref": "1ae970f48e1f4a1d006fd0990d4b982860240157",
-  "source_commit": "1ae970f",
+  "source_ref": "4e54fcc8c51d19ee960ba0f71fca3b5f3538bc35",
+  "source_commit": "4e54fcc",
   "memos": [
     {
       "number": "001",
@@ -99,13 +99,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-10-04",
-      "summary": "Marjum 2026-07 self-EMI tests: the four test sessions of 07-14/15 step by step, the screenshot clock (PDT), the phase-B input mapping, per-step spectra and changes, the Panda's imprint",
+      "version": "2026-12-21",
+      "summary": "Marjum 2026-07 self-EMI tests: the four test sessions of 07-14/15 step by step, the screenshot clock (PDT), the phase-B input mapping, per-step spectra and changes, the Panda's imprint; the field base's (Hermit's Cabin) broadband term in box-air's antenna",
       "pdf": "/living/memo-007.pdf",
-      "pdf_bytes": 8122252,
-      "pdf_sha256": "5d4ef8861799698eb11ccc96830855b66cf7c3bfec5bd3ba78451c309178fa67",
-      "commit": "4486083",
-      "commit_date": "2026-10-31T15:33:33+00:00"
+      "pdf_bytes": 8231171,
+      "pdf_sha256": "078ad5e378bc857a10673f69dccb6d592becf99ebcd35371edff2b829f50943d",
+      "commit": "4e54fcc",
+      "commit_date": "2026-12-21T06:20:19-08:00"
     },
     {
       "number": "008",
