@@ -1,6 +1,6 @@
 {
-  "source_ref": "4e54fcc8c51d19ee960ba0f71fca3b5f3538bc35",
-  "source_commit": "4e54fcc",
+  "source_ref": "6a1fd0ddb8868ed08a435b7b61f25fed61ca31b9",
+  "source_commit": "6a1fd0d",
   "memos": [
     {
       "number": "001",
@@ -54,13 +54,13 @@
       "authors": [
         "EIGSEP Team"
       ],
-      "version": "2026-10-23",
-      "summary": "Marjum 2026-07 receiver and temperature calibration: reference plane P, the Y factor with reflection corrections, the tcal product and its validation and coverage, the switch-file and contaminated-visit defects, the low-band failure, and the open noise-source temperature",
+      "version": "2026-12-22",
+      "summary": "Marjum 2026-07 receiver and temperature calibration: reference plane P, the Y factor with reflection corrections, the tcal product and its validation and coverage, the contaminated calibration visits, the VNA's step at 46.875 MHz, the low-band failure, the noise source's temperature measured on the bench, and the night fit's calibration (provisional)",
       "pdf": "/living/memo-004.pdf",
-      "pdf_bytes": 952440,
-      "pdf_sha256": "4d2e520c94fc89ba248c3a506f8a249c897f8c7367881e1fdb7a960c4699f5e0",
-      "commit": "3b18c89",
-      "commit_date": "2026-10-24T00:18:26+00:00"
+      "pdf_bytes": 3176164,
+      "pdf_sha256": "ac6ec785ebc6afa51b9f8051d2ad0c82b077b8dd8fc0bbc7f1c0dfc0aa6bc1cf",
+      "commit": "6a1fd0d",
+      "commit_date": "2026-12-22T11:13:33-08:00"
     },
     {
       "number": "005",
